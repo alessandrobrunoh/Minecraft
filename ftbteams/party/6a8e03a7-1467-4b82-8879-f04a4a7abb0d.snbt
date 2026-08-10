@@ -1,0 +1,22 @@
+{
+	id: "6a8e03a7-1467-4b82-8879-f04a4a7abb0d"
+	type: "party"
+	owner: "bf98b478-0a95-4d40-ae4d-fd79a71980f7"
+	ranks: {
+		c0945554-ad76-4c1c-9658-9887139912b1: "member"
+		bf98b478-0a95-4d40-ae4d-fd79a71980f7: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Volante__'s Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF5967"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1785939158131L, text: "{\"color\":\"yellow\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"Volante__\"}]}" }
+		{ from: "bf98b478-0a95-4d40-ae4d-fd79a71980f7", date: 1785939158134L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.invited\",\"with\":[{\"color\":\"yellow\",\"text\":\"tacosalfornoh\"}]}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1785939504830L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"tacosalfornoh\"}]}" }
+	]
+	extra: { }
+}
