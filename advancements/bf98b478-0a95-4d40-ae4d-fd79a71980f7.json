@@ -7006,6 +7006,7 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "apple": "2026-08-05 17:08:25 +0200",
+      "bread": "2026-08-10 19:19:38 +0200",
       "cookie": "2026-08-05 19:51:22 +0200"
     },
     "done": false
@@ -14547,375 +14548,21 @@
     },
     "done": true
   },
-  "mapperbase:recipes/mapperbase_group/steel_shovel": {
+  "create:recipes/misc/crafting/kinetics/gearbox_from_conversion": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_item": "2026-08-08 23:03:21 +0200"
     },
     "done": true
   },
-  "create:recipes/decorations/brass_bars_from_ingots_brass_stonecutting": {
+  "immersiveengineering:recipes/misc/crafting/fluid_sorter": {
     "criteria": {
-      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
+      "has_fluid_pipe": "2026-08-08 23:22:09 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/treated_wood_horizontal": {
+  "immersiveengineering:recipes/misc/crafting/fluid_pump": {
     "criteria": {
-      "has_creosote": "2026-08-09 00:08:58 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/elevator_pulley": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/waterwheel_segment": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "embellishcraft:recipes/embellishcraft_industrial_group/steel_beam": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/decorations/brass_ladder_from_ingots_brass_stonecutting": {
-    "criteria": {
-      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/ingot_aluminum_to_nugget_aluminum": {
-    "criteria": {
-      "has_ingot_aluminum": "2026-08-08 23:33:37 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/blue_stained_glass_pane_from_glass_pane": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/drillhead_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/blue_toilet": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_catwalk_stairs_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "mapperbase:recipes/mapperbase_group/steel_helmet": {
-    "criteria": {
-      "has_steel": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/coke_to_slab": {
-    "criteria": {
-      "has_coke": "2026-08-09 00:11:12 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/magenta_dye_from_blue_red_pink": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/placard": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "mapperbase:recipes/mapperbase_group/steel_fence_gate": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:main/make_steel": {
-    "criteria": {
-      "has_item": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/coil_hv": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wirecoil_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_bars": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/connector_mv_relay": {
-    "criteria": {
-      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/brass_tunnel": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "mapperbase:recipes/mapperbase_group/steel_chestplate": {
-    "criteria": {
-      "has_steel": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/large_water_wheel": {
-    "criteria": {
-      "has_item": "2026-08-09 00:08:04 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/blue_kitchen_storage_cabinet_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/windmill_blade": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/blastbrick_reinforced": {
-    "criteria": {
-      "has_blastbrick": "2026-08-08 23:57:28 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/blue_toilet": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/brass_funnel": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/gunpart_drum": {
-    "criteria": {
-      "has_ingot_steel": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/smelting/slag_glass": {
-    "criteria": {
-      "has_slag": "2026-08-09 01:16:39 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/craftingtable": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "embellishcraft:recipes/embellishcraft_industrial_group/air_duct": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/content_observer": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/display_link": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "create:brass": {
-    "criteria": {
-      "0": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/capacitor_mv": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_blue_wool": {
-    "criteria": {
-      "has_needed_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/capacitor_hv": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_catwalk_railing_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/plate_aluminum_hammering": {
-    "criteria": {
-      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_bars_overlay_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/stick_aluminum": {
-    "criteria": {
-      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/component_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "mapperbase:recipes/mapperbase_group/steel_pickaxe": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:tools/tools_root": {
-    "criteria": {
-      "has_item": "2026-08-09 00:12:24 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_blue_bed": {
-    "criteria": {
-      "has_needed_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_bars_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/treated_fence": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/blue_cooler_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/misc/reinforced_nether_brick_fence": {
-    "criteria": {
-      "has_stick": "2026-08-08 23:49:10 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/blue_kitchen_sink": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wirecoil_structure_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/ingot_aluminum_to_storage_aluminum": {
-    "criteria": {
-      "has_ingot_aluminum": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/shovel_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "create:water_wheel": {
-    "criteria": {
-      "0": "2026-08-09 00:56:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/slag_brick": {
-    "criteria": {
-      "has_slag": "2026-08-09 01:16:39 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/pickaxe_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/gold_nugget_from_smelting": {
-    "criteria": {
-      "has_golden_chestplate": "2026-08-09 00:56:29 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/blue_candle": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "embellishcraft:recipes/embellishcraft_industrial_group/steel_wall_ladder": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_fluid_pipe": "2026-08-08 23:22:09 +0200"
     },
     "done": true
   },
@@ -14925,57 +14572,165 @@
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/stick_steel": {
+  "createbigcannons:recipes/misc/quickfiring_mechanism": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_lever": "2026-08-08 23:25:03 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/rockcutter": {
+  "immersiveengineering:recipes/misc/crafting/ingot_aluminum_to_nugget_aluminum": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_ingot_aluminum": "2026-08-08 23:33:37 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/hoe_steel": {
+  "immersiveengineering:recipes/misc/crafting/nugget_aluminum_to_ingot_aluminum": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_nugget_aluminum": "2026-08-08 23:33:37 +0200"
     },
     "done": true
   },
-  "create:recipes/misc/crafting/kinetics/brass_hand": {
+  "immersiveengineering:recipes/misc/crafting/plate_aluminum_hammering": {
     "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
+      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/blue_sofa_from_dyeing": {
+  "immersiveengineering:recipes/misc/crafting/stick_aluminum": {
     "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
+      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/misc/constructing/blue_basin": {
+  "immersiveengineering:recipes/misc/crafting/ingot_aluminum_to_storage_aluminum": {
     "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+      "has_ingot_aluminum": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
-  "mapperbase:recipes/mapperbase_group/steel_block": {
+  "immersiveengineering:recipes/misc/crafting/alu_wallmount": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/coke_from_slab": {
+  "immersiveengineering:recipes/misc/crafting/alu_fence": {
     "criteria": {
-      "has_coke": "2026-08-09 00:11:12 +0200"
+      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
-  "mapperbase:recipes/mapperbase_group/steel_leggings": {
+  "immersiveengineering:recipes/misc/crafting/wirecoil_redstone": {
     "criteria": {
-      "has_steel": "2026-08-09 01:18:57 +0200"
+      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wire_aluminum": {
+    "criteria": {
+      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/storage_aluminum_to_ingot_aluminum": {
+    "criteria": {
+      "has_storage_aluminum": "2026-08-08 23:40:00 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/alu_scaffolding_standard": {
+    "criteria": {
+      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/misc/reinforced_nether_brick_fence": {
+    "criteria": {
+      "has_stick": "2026-08-08 23:49:10 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_bricks": {
+    "criteria": {
+      "has_nether_brick": "2026-08-08 23:49:10 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:main/use_cutting_board": {
+    "criteria": {
+      "cutting_board": "2026-08-08 23:49:10 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/blastbrick_reinforced": {
+    "criteria": {
+      "has_blastbrick": "2026-08-08 23:57:28 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/blastbrick_from_slab": {
+    "criteria": {
+      "has_blastbrick": "2026-08-08 23:57:28 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/blastbrick_to_slab": {
+    "criteria": {
+      "has_blastbrick": "2026-08-08 23:57:28 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/large_water_wheel": {
+    "criteria": {
+      "has_item": "2026-08-09 00:08:04 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_wood_horizontal": {
+    "criteria": {
+      "has_creosote": "2026-08-09 00:08:58 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:main/creosote": {
+    "criteria": {
+      "has_item": "2026-08-09 00:08:58 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/waterwheel_segment": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/windmill_blade": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/craftingtable": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/capacitor_mv": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/capacitor_hv": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_fence": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
     },
     "done": true
   },
@@ -14991,105 +14746,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/blue_stool_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_facade_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/plate_steel_hammering": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/blue_kitchen_cabinetry": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/building_blocks/brass_window": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/redstone_contact": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/purple_dye": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createbigcannons:recipes/misc/steel_screw_lock": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
   "immersiveengineering:recipes/misc/crafting/reinforced_crate": {
     "criteria": {
       "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/alu_wallmount": {
-    "criteria": {
-      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/nether_bricks": {
-    "criteria": {
-      "has_nether_brick": "2026-08-08 23:49:10 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/alu_fence": {
-    "criteria": {
-      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/plate_silver_hammering": {
-    "criteria": {
-      "has_silver_ingot": "2026-08-09 00:22:59 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wirecoil_redstone": {
-    "criteria": {
-      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/fluid_sorter": {
-    "criteria": {
-      "has_fluid_pipe": "2026-08-08 23:22:09 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/clockwork_bearing": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/curiosities/peculiar_bell": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
     },
     "done": true
   },
@@ -15105,15 +14764,165 @@
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/coal_coke_to_coke": {
+  "immersiveengineering:recipes/misc/crafting/wooden_barrel": {
     "criteria": {
-      "has_coal_coke": "2026-08-09 01:15:09 +0200"
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/storage_silver_to_ingot_silver": {
+  "immersiveengineering:recipes/misc/crafting/workbench": {
     "criteria": {
-      "has_storage_silver": "2026-08-09 00:22:59 +0200"
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_wood_vertical_from_horizontal": {
+    "criteria": {
+      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_wallmount": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/stairs_treated_wood_horizontal": {
+    "criteria": {
+      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_wood_horizontal_to_slab": {
+    "criteria": {
+      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/treated_scaffold": {
+    "criteria": {
+      "has_treated_planks": "2026-08-09 00:09:19 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/coke_to_slab": {
+    "criteria": {
+      "has_coke": "2026-08-09 00:11:12 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/coke_from_slab": {
+    "criteria": {
+      "has_coke": "2026-08-09 00:11:12 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:tools/tools_root": {
+    "criteria": {
+      "has_item": "2026-08-09 00:12:24 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:main/craft_workbench": {
+    "criteria": {
+      "has_item": "2026-08-09 00:12:24 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wooden_grip": {
+    "criteria": {
+      "has_treated_sticks": "2026-08-09 00:12:27 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blue_stained_glass_pane_from_glass_pane": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_toilet": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_blue_red_pink": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/blue_toilet": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_blue_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_blue_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_cooler_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/blue_kitchen_sink": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blue_candle": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/blue_basin": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/blue_kitchen_cabinetry": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/purple_dye": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
     },
     "done": true
   },
@@ -15129,129 +14938,9 @@
     },
     "done": true
   },
-  "immersiveengineering:main/craft_workbench": {
-    "criteria": {
-      "has_item": "2026-08-09 00:12:24 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_catwalk_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/connector_mv": {
-    "criteria": {
-      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:main/creosote": {
-    "criteria": {
-      "has_item": "2026-08-09 00:08:58 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/rotation_speed_controller": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/coke_to_coal_coke": {
-    "criteria": {
-      "has_coke": "2026-08-09 01:15:09 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wooden_barrel": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/storage_steel_to_ingot_steel": {
-    "criteria": {
-      "has_storage_steel": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/axe_steel": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/mechanical_arm": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wooden_grip": {
-    "criteria": {
-      "has_treated_sticks": "2026-08-09 00:12:27 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/nugget_aluminum_to_ingot_aluminum": {
-    "criteria": {
-      "has_nugget_aluminum": "2026-08-08 23:33:37 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/gold_nugget_from_blasting": {
-    "criteria": {
-      "has_golden_chestplate": "2026-08-09 00:56:29 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/gearbox_from_conversion": {
-    "criteria": {
-      "has_item": "2026-08-08 23:03:21 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/fertilizer": {
-    "criteria": {
-      "has_slag": "2026-08-09 01:16:39 +0200"
-    },
-    "done": true
-  },
   "cfm:recipes/decorations/dye_blue_picket_gate": {
     "criteria": {
       "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/steel_scaffolding_standard": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/blastbrick_from_slab": {
-    "criteria": {
-      "has_blastbrick": "2026-08-08 23:57:28 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/workbench": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wire_aluminum": {
-    "criteria": {
-      "has_aluminum_ingot": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/fluid_pump": {
-    "criteria": {
-      "has_fluid_pipe": "2026-08-08 23:22:09 +0200"
     },
     "done": true
   },
@@ -15261,39 +14950,9 @@
     },
     "done": true
   },
-  "mapperbase:recipes/mapperbase_group/steel_sword": {
-    "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_door": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/blue_kitchen_drawer": {
     "criteria": {
       "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/treated_wood_vertical_from_horizontal": {
-    "criteria": {
-      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wire_electrum": {
-    "criteria": {
-      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_mesh_fence_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
     },
     "done": true
   },
@@ -15327,9 +14986,153 @@
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/sawblade": {
+  "minecraft:recipes/misc/magenta_dye_from_blue_red_white_dye": {
     "criteria": {
-      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_grill_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/cyan_dye": {
+    "criteria": {
+      "has_blue_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/blue_placard_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_lamp_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/blue_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-08-09 00:14:30 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_bars_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/elevator_pulley": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_ladder_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_stairs_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/placard": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_tunnel": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_funnel": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_railing_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars_overlay_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/brass_hand": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_facade_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/building_blocks/brass_window": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/curiosities/peculiar_bell": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_door": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_mesh_fence_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
     },
     "done": true
   },
@@ -15339,9 +15142,177 @@
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/ingot_steel_to_storage_steel": {
+  "create:recipes/misc/crafting/materials/brass_block_from_compacting": {
     "criteria": {
-      "has_ingot_steel": "2026-08-09 01:18:57 +0200"
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_support": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_support_wedge_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_scaffolding_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/brass_nugget_from_decompacting": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/flywheel": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_table_cloth_from_ingots_brass_stonecutting": {
+    "criteria": {
+      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_trapdoor": {
+    "criteria": {
+      "has_item": "2026-08-09 00:22:47 +0200"
+    },
+    "done": true
+  },
+  "create:brass_casing": {
+    "criteria": {
+      "0": "2026-08-09 00:22:58 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/plate_silver_hammering": {
+    "criteria": {
+      "has_silver_ingot": "2026-08-09 00:22:59 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/storage_silver_to_ingot_silver": {
+    "criteria": {
+      "has_storage_silver": "2026-08-09 00:22:59 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/ingot_silver_to_storage_silver": {
+    "criteria": {
+      "has_ingot_silver": "2026-08-09 00:22:59 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/content_observer": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/display_link": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/redstone_contact": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/clockwork_bearing": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/rotation_speed_controller": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_arm": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_crafter": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/brass_door": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/stockpile_switch": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/sequenced_gearshift": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/nixie_tube": {
+    "criteria": {
+      "has_item": "2026-08-09 00:23:01 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/connector_mv_relay": {
+    "criteria": {
+      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/connector_mv": {
+    "criteria": {
+      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wire_electrum": {
+    "criteria": {
+      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wirecoil_electrum": {
+    "criteria": {
+      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/plate_electrum_hammering": {
+    "criteria": {
+      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/sheetmetal_electrum": {
+    "criteria": {
+      "has_plate_electrum": "2026-08-09 00:46:27 +0200"
     },
     "done": true
   },
@@ -15351,9 +15322,249 @@
     },
     "done": true
   },
-  "create:recipes/misc/crafting/materials/brass_block_from_compacting": {
+  "create:water_wheel": {
     "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
+      "0": "2026-08-09 00:56:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_chestplate": "2026-08-09 00:56:29 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_chestplate": "2026-08-09 00:56:29 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/redstone_link_wildcard": {
+    "criteria": {
+      "has_item": "2026-08-09 00:59:36 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:main/mb_blastfurnace": {
+    "criteria": {
+      "form_multiblock": "2026-08-09 01:14:38 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/coal_coke_to_coke": {
+    "criteria": {
+      "has_coal_coke": "2026-08-09 01:15:09 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/coke_to_coal_coke": {
+    "criteria": {
+      "has_coke": "2026-08-09 01:15:09 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/smelting/slag_glass": {
+    "criteria": {
+      "has_slag": "2026-08-09 01:16:39 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/slag_brick": {
+    "criteria": {
+      "has_slag": "2026-08-09 01:16:39 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/fertilizer": {
+    "criteria": {
+      "has_slag": "2026-08-09 01:16:39 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/stonecutting/slag_brick": {
+    "criteria": {
+      "has_slag": "2026-08-09 01:16:39 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_shovel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "embellishcraft:recipes/embellishcraft_industrial_group/steel_beam": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/drillhead_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_helmet": {
+    "criteria": {
+      "has_steel": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_fence_gate": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:main/make_steel": {
+    "criteria": {
+      "has_item": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/coil_hv": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wirecoil_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_chestplate": {
+    "criteria": {
+      "has_steel": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/gunpart_drum": {
+    "criteria": {
+      "has_ingot_steel": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "embellishcraft:recipes/embellishcraft_industrial_group/air_duct": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/component_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_pickaxe": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/wirecoil_structure_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/shovel_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/pickaxe_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "embellishcraft:recipes/embellishcraft_industrial_group/steel_wall_ladder": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/stick_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/rockcutter": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/hoe_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_block": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_leggings": {
+    "criteria": {
+      "has_steel": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/plate_steel_hammering": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "createbigcannons:recipes/misc/steel_screw_lock": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/storage_steel_to_ingot_steel": {
+    "criteria": {
+      "has_storage_steel": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/axe_steel": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/steel_scaffolding_standard": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "mapperbase:recipes/mapperbase_group/steel_sword": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/sawblade": {
+    "criteria": {
+      "has_steel_ingot": "2026-08-09 01:18:57 +0200"
+    },
+    "done": true
+  },
+  "immersiveengineering:recipes/misc/crafting/ingot_steel_to_storage_steel": {
+    "criteria": {
+      "has_ingot_steel": "2026-08-09 01:18:57 +0200"
     },
     "done": true
   },
@@ -15375,12 +15586,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/magenta_dye_from_blue_red_white_dye": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
   "mapperbase:recipes/mapperbase_group/steel_rod": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
@@ -15393,99 +15598,15 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/blue_grill_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/brass_support": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/ingot_silver_to_storage_silver": {
-    "criteria": {
-      "has_ingot_silver": "2026-08-09 00:22:59 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/stonecutting/slag_brick": {
-    "criteria": {
-      "has_slag": "2026-08-09 01:16:39 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/mechanical_crafter": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/cyan_dye": {
-    "criteria": {
-      "has_blue_dye": "2026-08-09 00:14:30 +0200"
-    },
-    "done": true
-  },
   "embellishcraft:recipes/embellishcraft_industrial_group/steel_door": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/storage_aluminum_to_ingot_aluminum": {
-    "criteria": {
-      "has_storage_aluminum": "2026-08-08 23:40:00 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/treated_wallmount": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/stairs_treated_wood_horizontal": {
-    "criteria": {
-      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "create_connected:recipes/crafting/kinetics/redstone_link_wildcard": {
-    "criteria": {
-      "has_item": "2026-08-09 00:59:36 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/wirecoil_electrum": {
-    "criteria": {
-      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/sheetmetal_electrum": {
-    "criteria": {
-      "has_plate_electrum": "2026-08-09 00:46:27 +0200"
-    },
-    "done": true
-  },
-  "create:brass_casing": {
-    "criteria": {
-      "0": "2026-08-09 00:22:58 +0200"
-    },
-    "done": true
-  },
   "mapperbase:recipes/mapperbase_group/steel_hoe": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "createdeco:recipes/decorations/blue_placard_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
     },
     "done": true
   },
@@ -15501,75 +15622,15 @@
     },
     "done": true
   },
-  "createdeco:recipes/decorations/brass_support_wedge_from_stonecutting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/decorations/brass_scaffolding_from_ingots_brass_stonecutting": {
-    "criteria": {
-      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/brass_door": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "createbigcannons:recipes/misc/quickfiring_mechanism": {
-    "criteria": {
-      "has_lever": "2026-08-08 23:25:03 +0200"
-    },
-    "done": true
-  },
   "createbigcannons:recipes/misc/steel_sliding_breechblock": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/treated_wood_horizontal_to_slab": {
-    "criteria": {
-      "has_treated_wood_horizontal": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
   "immersiveengineering:multiblocks/multiblocks_root": {
     "criteria": {
       "has_item": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/treated_scaffold": {
-    "criteria": {
-      "has_treated_planks": "2026-08-09 00:09:19 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/logistics/stockpile_switch": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/sequenced_gearshift": {
-    "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/plate_electrum_hammering": {
-    "criteria": {
-      "has_electrum_ingot": "2026-08-09 00:41:29 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/materials/brass_nugget_from_decompacting": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
     },
     "done": true
   },
@@ -15585,33 +15646,9 @@
     },
     "done": true
   },
-  "immersiveengineering:recipes/misc/crafting/blastbrick_to_slab": {
-    "criteria": {
-      "has_blastbrick": "2026-08-08 23:57:28 +0200"
-    },
-    "done": true
-  },
   "immersiveengineering:recipes/misc/crafting/steel_wallmount": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
-    },
-    "done": true
-  },
-  "farmersdelight:main/use_cutting_board": {
-    "criteria": {
-      "cutting_board": "2026-08-08 23:49:10 +0200"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/flywheel": {
-    "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
-  "immersiveengineering:recipes/misc/crafting/alu_scaffolding_standard": {
-    "criteria": {
-      "has_alu_ingot": "2026-08-08 23:40:00 +0200"
     },
     "done": true
   },
@@ -15621,45 +15658,453 @@
     },
     "done": true
   },
-  "create:recipes/decorations/brass_table_cloth_from_ingots_brass_stonecutting": {
-    "criteria": {
-      "has_ingots_brass": "2026-08-09 00:22:47 +0200"
-    },
-    "done": true
-  },
   "mapperbase:recipes/mapperbase_group/steel_nugget_from_ingot": {
     "criteria": {
       "has_steel_ingot": "2026-08-09 01:18:57 +0200"
     },
     "done": true
   },
-  "create:recipes/misc/crafting/kinetics/nixie_tube": {
+  "create:recipes/misc/crafting/kinetics/smart_chute": {
     "criteria": {
-      "has_item": "2026-08-09 00:23:01 +0200"
+      "has_item": "2026-08-10 19:16:56 +0200"
     },
     "done": true
   },
-  "createdeco:recipes/decorations/brass_trapdoor": {
+  "create:super_glue": {
     "criteria": {
-      "has_item": "2026-08-09 00:22:47 +0200"
+      "0": "2026-08-10 19:19:02 +0200"
     },
     "done": true
   },
-  "immersiveengineering:main/mb_blastfurnace": {
+  "minecraft:recipes/food/dried_kelp_from_grill_cooking": {
     "criteria": {
-      "form_multiblock": "2026-08-09 01:14:38 +0200"
+      "has_kelp": "2026-08-10 19:21:28 +0200"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/blue_lamp_from_dyeing": {
+  "minecraft:recipes/food/dried_kelp_from_smelting": {
     "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
+      "has_kelp": "2026-08-10 19:21:28 +0200"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/blue_kitchen_cabinetry_from_dyeing": {
+  "minecraft:recipes/food/dried_kelp_from_campfire_cooking": {
     "criteria": {
-      "has_dye": "2026-08-09 00:14:30 +0200"
+      "has_kelp": "2026-08-10 19:21:28 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smoking": {
+    "criteria": {
+      "has_kelp": "2026-08-10 19:21:28 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "kelp": "2026-08-10 19:24:33 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/cut_copper_stairs_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_slab_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/copper_hull": {
+    "criteria": {
+      "has_item": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_block_from_honeycomb": {
+    "criteria": {
+      "has_copper_block": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/copper_hull_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-08-10 19:36:32 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/curiosities/brown_toolbox": {
+    "criteria": {
+      "has_item": "2026-08-10 19:42:18 +0200"
+    },
+    "done": true
+  },
+  "create:mechanical_pump_0": {
+    "criteria": {
+      "0": "2026-08-10 19:50:38 +0200"
+    },
+    "done": true
+  },
+  "create:water_supply": {
+    "criteria": {
+      "0": "2026-08-10 19:50:42 +0200"
+    },
+    "done": true
+  },
+  "create:steam_engine": {
+    "criteria": {
+      "0": "2026-08-10 19:54:55 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/brass_gearbox": {
+    "criteria": {
+      "has_item": "2026-08-10 19:55:56 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/encased_chain_cogwheel": {
+    "criteria": {
+      "has_item": "2026-08-10 20:12:28 +0200"
+    },
+    "done": true
+  },
+  "create:speed_controller": {
+    "criteria": {
+      "0": "2026-08-10 21:54:27 +0200"
+    },
+    "done": true
+  },
+  "create:stressometer": {
+    "criteria": {
+      "0": "2026-08-10 21:55:10 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/raw_copper": {
+    "criteria": {
+      "has_raw_copper_block": "2026-08-10 22:33:43 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars_overlay": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/light_gray_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/cyan_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "bigreactors:recipes/building_blocks/turbine/reinforced/activefluidport_forge": {
+    "criteria": {
+      "has_item2": "2026-08-11 03:34:27 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/gray_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-08-11 03:34:27 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/red_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_mesh_fence": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_hypertube:recipes/misc/hypertube_entrance": {
+    "criteria": {
+      "has_brass_sheet": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/vertical_parallel_gearbox_from_conversion": {
+    "criteria": {
+      "has_item": "2026-08-11 04:07:33 +0200"
+    },
+    "done": true
+  },
+  "create_hypertube:recipes/misc/hypertube": {
+    "criteria": {
+      "has_brass_sheet": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/yellow_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:encased_fan": {
+    "criteria": {
+      "0": "2026-08-11 03:29:34 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/inverted_gearshift_from_conversion": {
+    "criteria": {
+      "has_item": "2026-08-11 03:58:14 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/blue_brass_lamp": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/red_brass_lamp": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/lime_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/blue_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brown_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:arm_blaze_burner": {
+    "criteria": {
+      "0": "2026-08-11 04:24:17 +0200"
+    },
+    "done": true
+  },
+  "create:fan_processing": {
+    "criteria": {
+      "0": "2026-08-11 04:03:28 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/light_blue_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/filter_clear": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:49 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/black_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/brass_chute": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_hypertube:recipes/misc/hyper_accelerator_small_cogwheel": {
+    "criteria": {
+      "has_precision_mechanism": "2026-08-11 04:23:49 +0200"
+    },
+    "done": true
+  },
+  "create:chute": {
+    "criteria": {
+      "0": "2026-08-11 03:18:31 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/orange_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:deployer": {
+    "criteria": {
+      "0": "2026-08-11 04:17:20 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/pink_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "bigreactors:recipes/building_blocks/reactor/reinforced/activefluidport_forge": {
+    "criteria": {
+      "has_item2": "2026-08-11 03:34:27 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_forge": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_support_wedge": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:belt": {
+    "criteria": {
+      "0": "2026-08-11 03:38:33 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/green_brass_lamp": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "bigreactors:recipes/building_blocks/turbine/basic/activefluidport_forge": {
+    "criteria": {
+      "has_item2": "2026-08-11 03:34:27 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/purple_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/vertical_six_way_gearbox_from_conversion": {
+    "criteria": {
+      "has_item": "2026-08-11 03:54:24 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/yellow_brass_lamp": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/magenta_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:mechanical_arm": {
+    "criteria": {
+      "0": "2026-08-11 04:24:19 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_railing_forge": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/parallel_gearbox_from_conversion": {
+    "criteria": {
+      "has_item": "2026-08-11 03:54:58 +0200"
+    },
+    "done": true
+  },
+  "createbigcannons:recipes/misc/big_cartridge_sheet": {
+    "criteria": {
+      "has_brass_sheet": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_sheet_metal": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create:portable_storage_interface": {
+    "criteria": {
+      "0": "2026-08-11 03:18:31 +0200"
+    },
+    "done": true
+  },
+  "create:precision_mechanism": {
+    "criteria": {
+      "0": "2026-08-11 04:23:49 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/green_placard": {
+    "criteria": {
+      "has_item": "2026-08-11 03:51:17 +0200"
+    },
+    "done": true
+  },
+  "create_hypertube:recipes/misc/hyper_accelerator_large_cogwheel": {
+    "criteria": {
+      "has_precision_mechanism": "2026-08-11 04:23:49 +0200"
+    },
+    "done": true
+  },
+  "create_connected:recipes/crafting/kinetics/six_way_gearbox_from_parallel": {
+    "criteria": {
+      "has_item": "2026-08-11 04:07:33 +0200"
     },
     "done": true
   },

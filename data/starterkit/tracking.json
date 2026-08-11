@@ -1,6 +1,7 @@
 {
   "singleplayer": {
-    "New World": true
+    "New World": true,
+    "Minecraft": true
   },
   "multiplayer": {
     "bf98b478-0a95-4d40-ae4d-fd79a71980f7": true,
