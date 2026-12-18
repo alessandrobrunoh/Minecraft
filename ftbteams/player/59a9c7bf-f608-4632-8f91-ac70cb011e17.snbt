@@ -1,0 +1,17 @@
+{
+	id: "59a9c7bf-f608-4632-8f91-ac70cb011e17"
+	type: "player"
+	player_name: "glig4r"
+	ranks: {
+		59a9c7bf-f608-4632-8f91-ac70cb011e17: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "glig4r"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFCB59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
